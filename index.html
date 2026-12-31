@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>रेहन र अञ्जली · शुभ विवाह</title>
+<meta name="claude:search" content="An animated Nepali and Newari wedding invitation. Carved temple doors open onto a courtyard, followed by the invitation, a Bikram Sambat calendar with countdown, and directions to the venue.">
+<meta name="theme-color" content="#3a120c">
+<meta property="og:title" content="रेहन र अञ्जली · शुभ विवाह">
+<meta property="og:description" content="You are cordially invited to our wedding">
+<meta property="og:image" content="assets/share.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Yatra+One&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<div id="loader"><img src="assets/ganesha.webp" alt="श्री गणेश"><div class="bar"><i></i></div></div>
+
+<section id="gate" aria-label="Temple doors">
+  <div class="sky"></div>
+  <div class="world">
+    <div class="side cornice-l"></div><div class="side cornice-r"></div>
+    <div class="side brick-l"></div><div class="side brick-r"></div>
+    <img class="road" src="assets/road.webp" alt="">
+    <div class="doorway">
+      <div class="yard"><div class="yard-temple"></div><div class="yard-light"></div></div>
+      <div class="leaf left"><img src="assets/door-left.webp" alt=""></div>
+      <div class="leaf right"><img src="assets/door-right.webp" alt=""></div>
+    </div>
+    <img class="frame" src="assets/gate-frame.webp" alt="Carved Newari temple gate with brick walls, protective eyes and guardian lions">
+    <span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span><span class="glow g4"></span>
+    <div class="spill"></div>
+  </div>
+  <canvas id="gate-birds" aria-hidden="true"></canvas>
+  <div class="gate-bottom"><img src="assets/monogram.webp" alt=""><p data-k="gate.message"></p><button id="open" type="button" data-k="gate.button"></button></div>
+</section>
+
+<main id="site">
+  <section class="hero corners-top">
+    <div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+    <div class="birds"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="hero-text">
+      <img class="mono" src="assets/monogram.webp" alt="">
+      <h1><span data-k="couple.groom"></span><i class="sep" aria-hidden="true"><b>♥&#xFE0E;</b></i><span data-k="couple.bride"></span></h1>
+      <p data-k="couple.dateLine"></p>
+      <p class="en" data-k="couple.dateEnglish"></p>
+      <a class="cue" href="#invitation" aria-label="Read the invitation">⌄</a>
+    </div>
+    <div class="temple-wrap"><img src="assets/temples.webp" alt="Newari temples of the old city square"><span class="light"></span></div>
+    <canvas id="hero-birds" aria-hidden="true"></canvas>
+    <div class="mist"></div>
+  </section>
+
+  <section id="invitation" class="invite paper">
+    <article class="panel center reveal corners">
+      <div class="ganesh"><span class="halo"></span><img src="assets/ganesha.webp" alt="श्री गणेश"></div>
+      <p class="om" data-k="ganesh"></p>
+      <div data-block="bwanapau"></div>
+      <div data-block="nimantrana"></div>
+      <div class="host"><h3 data-k="host.heading"></h3><p data-k="host.name"></p></div>
+      <div class="lions">
+        <div class="lion"><img src="assets/lion.webp" alt="Guardian lion"></div>
+        <div class="lion flip"><img src="assets/lion.webp" alt="Guardian lion"></div>
+      </div>
+    </article>
+
+    <aside class="panel right reveal corners">
+      <div data-side="karyakram"></div>
+      <div data-list="darshan"></div>
+      <div class="side-temple t-r"><img src="assets/temples.webp" alt=""></div>
+    </aside>
+
+    <aside class="panel left reveal corners">
+      <div data-side="jyajhwa"></div>
+      <div data-list="lan"></div>
+      <div class="side-temple t-l"><img src="assets/temples.webp" alt=""></div>
+    </aside>
+  </section>
+
+  <section class="cal-section paper">
+    <div class="pillar pl"><img src="assets/gate.webp" alt="" loading="lazy"></div>
+    <div class="arch paper reveal corners">
+      <img class="mono" src="assets/monogram.webp" alt="R and A monogram">
+      <img class="couple" src="assets/couple.webp" alt="The bride and groom">
+      <h2 data-k="calendar.title"></h2>
+      <div id="calendar"></div>
+      <h3 class="cd-title" data-k="calendar.countdownHeading"></h3>
+      <div id="countdown" role="timer"></div>
+      <p id="cd-done" data-k="calendar.countdownDone" hidden></p>
+
+      <div class="venue">
+        <p class="eyebrow" data-k="location.heading"></p>
+        <h3 data-k="location.venue"></h3>
+        <p class="en" data-k="location.venueEnglish"></p>
+        <p data-k="location.address"></p>
+        <a class="qr maps" target="_blank" rel="noopener"><img src="assets/qr.png" alt="QR code for the wedding location"></a>
+        <p class="qr-cap" data-k="location.qrCaption"></p>
+        <a class="btn maps" target="_blank" rel="noopener" data-k="location.button"></a>
+      </div>
+    </div>
+    <div class="pillar pr"><img src="assets/gate.webp" alt="" loading="lazy"></div>
+  </section>
+
+  <footer>
+    <div class="ft-cornice" aria-hidden="true"></div>
+    <i class="ft-pillar l" aria-hidden="true"></i><i class="ft-pillar r" aria-hidden="true"></i>
+    <img class="ft-lintel" src="assets/lintel.webp" alt="" loading="lazy">
+    <p>Original invitation card</p>
+    <div class="cards">
+      <a href="assets/card-page-1.webp" target="_blank" rel="noopener"><img src="assets/card-page-1.webp" alt="Invitation card, inside" loading="lazy"></a>
+      <a href="assets/card-page-2.webp" target="_blank" rel="noopener"><img src="assets/card-page-2.webp" alt="Invitation card, calendar side" loading="lazy"></a>
+    </div>
+  </footer>
+</main>
+
+<canvas id="air" aria-hidden="true"></canvas>
+<div id="player" hidden>
+  <button type="button" id="pp" aria-label="Pause music"></button>
+  <button type="button" id="mute" aria-label="Mute music"></button>
+</div>
+<audio id="music" loop preload="auto" playsinline></audio>
+
+<script src="content.js"></script>
+<script src="pigeons.js"></script>
+<script src="app.js"></script>
+<script src="lions.js"></script>
+</body>
+</html>
